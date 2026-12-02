@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nation 11 | Multi Cuisine Restaurant | Satara</title>
+<meta name="description" content="Nation 11 — multi cuisine restaurant on Satara–Koregaon Road, Sadar Bazar, Satara. 4.1 stars from 2,605 ratings. Call or WhatsApp to order and enquire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/motion@11/dist/motion.umd.min.js"></script>
+<style>
+  :root{
+    --maroon:#7c1d1d; --maroon-2:#9b2226; --saffron:#f59e0b; --gold:#fbbf24;
+    --teal:#0f766e; --green:#15803d; --pink:#db2777; --cream:#fff7e6; --cream-2:#ffedd5;
+    --ink:#1c1005; --card:#ffffff; --radius:18px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Outfit',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5;overflow-x:hidden;
+    background-image:radial-gradient(#f59e0b22 1.5px,transparent 1.5px);background-size:26px 26px}
+  h1,h2,h3{font-family:'Fraunces',serif;line-height:1.05}
+  .display{font-family:'Archivo Black',sans-serif;letter-spacing:-.01em}
+  img{max-width:100%} a{text-decoration:none;color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .pill{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .reveal{opacity:0;transform:translateY(22px)}
+  /* header */
+  header{position:sticky;top:0;z-index:60;background:var(--maroon);color:#fff;border-bottom:4px solid var(--saffron)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:11px}
+  .brand .mark{width:46px;height:46px;border-radius:14px;background:var(--saffron);color:var(--maroon);display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:20px;transform:rotate(-4deg);box-shadow:3px 3px 0 #fff}
+  .brand b{font-family:'Fraunces',serif;font-size:22px;display:block;line-height:1}
+  .brand small{color:#fde68a;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+  .navlinks{display:flex;gap:4px;flex-wrap:wrap}
+  .navlinks a{padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px;color:#ffe9c2}
+  .navlinks a:hover{background:#ffffff22;color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:800;font-size:15px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+  .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+  .btn-green{background:#25d366;color:#062b16}
+  .btn-gold{background:var(--gold);color:var(--ink)}
+  .btn-white{background:#fff;color:var(--ink)}
+
+  /* hero */
+  .hero{padding:44px 0 8px;text-align:center;position:relative}
+  .hero .kicker{background:var(--teal);color:#fff}
+  .hero h1{font-size:clamp(52px,11vw,118px);font-weight:900;color:var(--maroon);margin:14px 0 4px}
+  .hero h1 span{color:var(--saffron);-webkit-text-stroke:2px var(--maroon)}
+  .hero .sub{font-size:clamp(18px,3.4vw,26px);font-weight:700;color:#44403c;max-width:720px;margin:0 auto}
+  .hero .sub b{color:var(--maroon-2)}
+  .badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .badge{padding:10px 16px;border-radius:14px;border:3px solid var(--ink);font-weight:800;font-size:14.5px;box-shadow:4px 4px 0 var(--ink)}
+  .b1{background:#fff}.b2{background:var(--gold)}.b3{background:#a7f3d0}.b4{background:#fbcfe8}
+  .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:8px 0 26px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:0 auto 10px}
+  .stat{background:#fff;border:3px solid var(--ink);border-radius:var(--radius);padding:16px 8px;box-shadow:5px 5px 0 var(--ink)}
+  .stat .num{font-family:'Archivo Black',sans-serif;font-size:clamp(24px,5vw,38px);color:var(--maroon)}
+  .stat .lbl{font-size:13px;font-weight:700;color:#57534e}
+  /* marquee */
+  .marquee{background:var(--ink);color:var(--gold);overflow:hidden;white-space:nowrap;padding:11px 0;font-family:'Archivo Black',sans-serif;font-size:15px;letter-spacing:.06em;border-top:4px solid var(--saffron);border-bottom:4px solid var(--saffron)}
+  .marquee span{display:inline-block;padding-left:100%;animation:scroll 22s linear infinite}
+  @keyframes scroll{to{transform:translateX(-100%)}}
+  section{padding:44px 0}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:20px}
+  .sec-head h2{font-size:clamp(30px,6vw,46px);font-weight:900;color:var(--maroon)}
+  .sec-head p{max-width:520px;color:#57534e;font-weight:600}
+  /* menu cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border:3px solid var(--ink);border-radius:var(--radius);padding:20px;box-shadow:6px 6px 0 var(--ink);transition:transform .18s}
+  .card:hover{transform:translateY(-4px) rotate(-.5deg)}
+  .card .emoji{font-size:42px;line-height:1}
+  .card h3{font-size:22px;margin:10px 0 6px}
+  .card p{color:#57534e;font-size:15px}
+  .card .tag{margin-top:12px;display:inline-block;font-size:12.5px;font-weight:800;padding:5px 10px;border-radius:999px;border:2px solid var(--ink)}
+  .c-teal{background:#ccfbf1}.c-gold{background:#fef3c7}.c-pink{background:#fce7f3}.c-green{background:#dcfce7}.c-orange{background:#ffedd5}.c-blue{background:#dbeafe}
+  .spot{transition:box-shadow .2s}
+  .spot:hover{box-shadow:0 0 0 4px #f59e0b66,6px 6px 0 var(--ink)}
+  /* why strip */
+  .why{background:var(--maroon);color:#fff;border-radius:26px;padding:28px;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+  .why h2{color:var(--gold);font-size:clamp(28px,5vw,40px);margin-bottom:14px}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .why-item{background:#ffffff14;border:2px solid #ffffff33;border-radius:16px;padding:16px}
+  .why-item b{display:block;font-size:17px;margin-bottom:4px}
+  .why-item span{color:#fde68a;font-size:14.5px}
+  /* visit */
+  .visit{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+  @media(max-width:760px){.visit{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}
+  .panel{background:#fff;border:3px solid var(--ink);border-radius:var(--radius);padding:22px;box-shadow:6px 6px 0 var(--ink)}
+  .panel h3{font-size:24px;margin-bottom:10px;color:var(--maroon)}
+  .panel p{color:#44403c;margin-bottom:8px}
+  .panel p b{color:var(--ink)}
+  .note{background:#fef3c7;border:2px dashed var(--maroon);border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}
+  footer{background:var(--ink);color:#e7e5e4;padding:28px 0;margin-top:20px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer b{color:#fff;font-family:'Fraunces',serif;font-size:19px}
+  footer small{color:#a8a29e}
+  .demo-tag{font-size:12px;color:#a8a29e}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">11</span><span><b>Nation 11</b><small>Multi Cuisine · Satara</small></span></a>
+    <nav class="navlinks"><a href="#menu">Menu</a><a href="#why">Why Us</a><a href="#visit">Visit Us</a></nav>
+    <a class="btn btn-green" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20I%20would%20like%20to%20order%20%2F%20enquire." target="_blank" rel="noopener">WhatsApp Order</a>
+  </div>
+</header>
+<main id="top">
+  <div class="hero wrap">
+    <span class="pill kicker">✦ Satara · Sadar Bazar · Since years of happy tables ✦</span>
+    <h1 class="display">NATION <span>11</span></h1>
+    <p class="sub">A <b>multi-cuisine restaurant</b> in the heart of Satara — North Indian favourites and much more, served fresh, every day.</p>
+    <div class="badges">
+      <span class="badge b1">★ 4.1 on Justdial</span>
+      <span class="badge b2">2,605 ratings</span>
+      <span class="badge b3">Premium menu</span>
+      <span class="badge b4">Dine-in · Takeaway</span>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-green" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20I%20would%20like%20to%20order%20%2F%20enquire." target="_blank" rel="noopener">💬 Order on WhatsApp</a>
+      <a class="btn btn-gold" href="tel:+919145237575">📞 Call 91452 37575</a>
+      <a class="btn btn-white" href="#menu">See the menu ↓</a>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="num"><span class="count" data-count="2605">0</span></div><div class="lbl">Justdial ratings</div></div>
+      <div class="stat reveal"><div class="num">4.1 ★</div><div class="lbl">Average rating</div></div>
+      <div class="stat reveal"><div class="num">₹575–₹620</div><div class="lbl">Menu items listed at</div></div>
+    </div>
+  </div>
+
+  <div class="marquee"><span>NORTH INDIAN ✦ MULTI CUISINE ✦ FRESH &amp; HOT ✦ SATARA ✦ NATION 11 ✦ NORTH INDIAN ✦ MULTI CUISINE ✦ FRESH &amp; HOT ✦ SATARA ✦ NATION 11 ✦&nbsp;</span></div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>What's on the table</h2>
+        <p>Multi-cuisine, North Indian at heart. Full menu with prices is confirmed on WhatsApp — tap any category to ask.</p>
+      </div>
+      <div class="grid">
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20North%20Indian%20menu." target="_blank" rel="noopener"><div class="emoji">🍛</div><h3>North Indian</h3><p>Rich gravies, paneer and dal favourites — the heart of the Nation 11 menu.</p><span class="tag c-gold">Ask on WhatsApp →</span></a>
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20tandoor%20menu." target="_blank" rel="noopener"><div class="emoji">🔥</div><h3>Tandoor &amp; Breads</h3><p>Fresh from the tandoor — naan, roti and kebabs, made to order.</p><span class="tag c-orange">Ask on WhatsApp →</span></a>
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20Chinese%20menu." target="_blank" rel="noopener"><div class="emoji">🍜</div><h3>Indo-Chinese</h3><p>Multi-cuisine picks for when the table wants something different.</p><span class="tag c-pink">Ask on WhatsApp →</span></a>
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20biryani%20and%20rice%20menu." target="_blank" rel="noopener"><div class="emoji">🍚</div><h3>Biryani &amp; Rice</h3><p>Fragrant rice dishes for lunch, dinner and family meals.</p><span class="tag c-green">Ask on WhatsApp →</span></a>
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20starters%20menu." target="_blank" rel="noopener"><div class="emoji">🥗</div><h3>Starters &amp; Snacks</h3><p>Small plates to start — perfect with family and friends.</p><span class="tag c-blue">Ask on WhatsApp →</span></a>
+        <a class="card spot reveal" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20please%20share%20your%20desserts%20and%20beverages%20menu." target="_blank" rel="noopener"><div class="emoji">🍨</div><h3>Desserts &amp; Beverages</h3><p>Something sweet to finish, and cool drinks to go with it.</p><span class="tag c-teal">Ask on WhatsApp →</span></a>
+      </div>
+      <div class="note reveal"><b>Menu prices:</b> dishes are listed at ₹575–₹620 in listings. The full menu with today's prices is confirmed on WhatsApp before you order — no surprises.</div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="why reveal">
+        <h2>Why Satara keeps coming back</h2>
+        <div class="why-grid">
+          <div class="why-item"><b>★ 2,605 ratings</b><span>One of Satara's most-reviewed restaurants — 4.1 stars on Justdial.</span></div>
+          <div class="why-item"><b>🍽️ Premium, multi-cuisine</b><span>North Indian favourites plus dishes for every taste at the table.</span></div>
+          <div class="why-item"><b>📍 Sadar Bazar</b><span>Easy to reach on Satara–Koregaon Road, Kalyani Nagar.</span></div>
+          <div class="why-item"><b>💬 Order in one tap</b><span>WhatsApp us your order or enquiry — no app, no account needed.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2>Visit us</h2><p>Walk in, call, or WhatsApp — whichever is easiest.</p></div>
+      <div class="visit">
+        <div class="panel reveal">
+          <h3>📍 Find us</h3>
+          <p><b>Nation 11, Multi Cuisine Restaurant</b></p>
+          <p>Satara–Koregaon Road, Kalyani Nagar,<br>Sadar Bazar, Satara</p>
+          <p>📞 <a href="tel:+919145237575"><b>+91 91452 37575</b></a><br>✉️ <a href="mailto:nation11satara@gmail.com"><b>nation11satara@gmail.com</b></a></p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Nation+11+Satara" target="_blank" rel="noopener"><b>Open in Google Maps →</b></a></p>
+          <div class="note">Timings are confirmed on WhatsApp — message us before you visit.</div>
+        </div>
+        <div class="panel reveal">
+          <h3>💬 Order / Enquire</h3>
+          <p>Send your order or question on WhatsApp and we will confirm the menu, price and time.</p>
+          <div class="cta-row" style="justify-content:flex-start;margin:14px 0 0">
+            <a class="btn btn-green" href="https://wa.me/919145237575?text=Hello%20Nation%2011%2C%20I%20would%20like%20to%20order%20%2F%20enquire." target="_blank" rel="noopener">WhatsApp us</a>
+            <a class="btn btn-gold" href="tel:+919145237575">Call now</a>
+          </div>
+          <div class="note">Demo website — full menu, photos and timings are added once the owner confirms them.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Nation 11</b><br><small>Multi Cuisine Restaurant · Satara–Koregaon Rd, Sadar Bazar, Satara · +91 91452 37575</small></div>
+    <div class="demo-tag">Demo website made for Nation 11 by Om Mirgane · ₹4,999 one-time · 30 days' free support</div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveals (Motion library when available, fallback to IntersectionObserver)
+  document.querySelectorAll('.reveal').forEach(function(el){
+    if(window.Motion && Motion.animate){
+      Motion.inView(el, function(){ Motion.animate(el,{opacity:[0,1],y:[22,0]},{duration:.6,easing:'ease-out'}); });
+    } else {
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){el.style.opacity=1;el.style.transform='none';io.disconnect();}});},{threshold:.12});
+      io.observe(el);
+    }
+  });
+  // CountUp for the ratings number
+  (function(){
+    var el=document.querySelector('.count'); if(!el) return;
+    var target=parseInt(el.dataset.count,10), t0=null;
+    function tick(ts){ if(!t0) t0=ts; var p=Math.min((ts-t0)/1200,1); el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-IN'); if(p<1) requestAnimationFrame(tick); }
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){requestAnimationFrame(tick);io.disconnect();}});});
+    io.observe(el);
+  })();
+</script>
+</body>
+</html>
